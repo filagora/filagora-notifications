@@ -114,6 +114,10 @@ Environment variables are prefixed `FILAGORA_`.
 Extend through documented contracts, events and registries. Anything not documented is
 `@internal`.
 
+Step-by-step guides: [register a notification category](docs/register-a-notification-category.md),
+[let people unsubscribe by link](docs/let-people-unsubscribe-by-link.md) and
+[notify the staff who hold a category](docs/notify-the-staff-who-hold-a-category.md).
+
 ## Testing
 
 ```bash
